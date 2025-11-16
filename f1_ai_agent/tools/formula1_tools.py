@@ -30,6 +30,7 @@ f1Service = Formula1Service()
 
 
 def getCurrentSeasonDrivers() -> List[Formula1TeamDriver]:
+    print("Calling getCurrentSeasonDrivers tool")
     drivers = f1Service.getCurrentSeasonDrivers()
     result: List[Formula1Driver] = []
     rank = 1
@@ -42,6 +43,7 @@ def getCurrentSeasonDrivers() -> List[Formula1TeamDriver]:
 
 
 def getTeam(teamId: str) -> Formula1Team:
+    print("calling getTeam tool")
     team = f1Service.getTeam(teamId=teamId)
     constructorsChampionships = 0
     driversChampionships = 0

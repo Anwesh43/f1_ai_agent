@@ -1,5 +1,8 @@
 from pydantic_ai import Agent
 from tools.formula1_tools import getCurrentSeasonDrivers, getTeam
+from dotenv import load_dotenv
+
+load_dotenv()
 
 f1_agent = Agent(
     system_prompt=f"""
